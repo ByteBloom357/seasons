@@ -1,0 +1,151 @@
+body{
+    margin: 0;
+    font-family: arial, sans-serif;
+    color: #333;
+    text-align: center;
+}
+
+.season{
+    padding: 30px 20px;
+    margin: 40px auto;
+    max-width: 1200px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1)
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    background-color: #c5c5c59f;
+    box-shadow: 0px 6px 10px #333;
+    color: #000;
+}
+
+
+ul{
+       background-color: #c5c5c59f;
+   font-size: 30px;
+   width: fit-content;
+   padding: 20px;
+   list-style: inside "❄️";
+   border: 2px;
+   border-radius: 10px;
+   box-shadow: 0px 6px 10px #333;
+
+}
+
+.summer ul {
+    list-style: inside "🌸";
+}
+
+.season li{
+    margin: 4px 0;
+    font-weight: bold;
+}
+
+.winter{
+background-image: url(https://t3.ftcdn.net/jpg/02/98/03/22/360_F_298032209_YD4pFLDyzMyqBzso5xF5USR05hxqGuXf.jpg);
+/*background-repeat: no repeat;*/}
+.winter div{
+    height: fit-content;
+    padding: 20px;
+
+
+}
+.spring{
+    background-image: url(photo_2026-01-01_23-53-49.jpg) ;
+/*background-repeat: no repeat;*/
+background-size: cover;
+ height: 700px;
+ display: flex;
+ flex-direction: column;
+ padding: 30px 20px 50px;
+ max-width: 1240px;
+ margin: 0 auto;
+}
+
+.section {
+    background-size: cover;
+ height: 700px;
+ display: flex;
+ flex-direction: column;
+ padding: 30px 20px 50px;
+ max-width: 1240px;
+ margin: 0 auto 60px;
+     border-radius: 12px;
+     box-sizing: border-box;
+
+}
+
+.images {
+    margin-top: auto;
+}
+
+
+.season_2 ul{
+   background-color: rgba(0, 0, 0, 0.1);
+   font-size:30px;
+   width: fit-content;
+   padding: 40px;
+   list-style: inside "🌷";
+   border: 200px;
+   border-radius: 10px;
+}
+
+
+.summer{
+     background-image: url(photo_2026-01-01_23-53-51.jpg);
+/*background-repeat: no repeat;*/
+background-size: cover;
+height: 700px;
+}
+.season_3 h1{
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.autumm{
+      background-image: url(photo_2026-01-01_23-53-50.jpg);
+background-size: cover;   
+    
+}
+
+
+.images{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.images img{
+    width: calc(25% - 12px);
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 6px 6px 4px rgba(0, 0, 0, 0.9);
+    transition: transform 0.3s
+}
+
+
+.winter {
+  background-image: url("https://images.unsplash.com/photo-1516455207990-7a41ce80f7ee");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 40px;
+}
+
+ ul {
+ text-align: left;
+}
+
+.season_4 ul {
+    list-style: inside "🍂";
+    font-size: 30px;
+}
+
+.Autumm {
+    position: relative;
+    background-image: url(photo_2026-01-01_23-53-50.jpg);
+      background-size: cover;
+  background-position: center;
+}
